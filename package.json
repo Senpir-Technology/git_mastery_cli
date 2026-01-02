@@ -1,0 +1,49 @@
+{
+  "name": "gitmastery",
+  "version": "1.0.0",
+  "description": "Git Mastery Hub CLI - Command-line tool for exercise lessons",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "INSTALLATION.md"
+  ],
+  "bin": {
+    "gitmastery": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "pack": "npm run build && npm pack",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "learning",
+    "cli",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "axios": "^1.6.2",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/inquirer": "^9.0.3",
+    "@types/fs-extra": "^11.0.4",
+    "typescript": "^5.8.3",
+    "vitest": "^2.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
